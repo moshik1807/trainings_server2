@@ -1,0 +1,32 @@
+[
+  {
+    "name": "m",
+    "password": "$2b$10$FAV3XauDXeZ1U2XZWovaIum2kfh9aAb8U9l2rTjQ5CwtAMzRRMt32",
+    "id": 1,
+    "profileImage": "/image.png"
+  },
+  {
+    "name": "c",
+    "password": "$2b$10$PYEVROqGI4JiCU/ZnXdAcOlPNLqdUFNOpjynkiq8niAZlfzojj7vy",
+    "id": 2,
+    "profileImage": "/image.png"
+  },
+  {
+    "name": "c",
+    "password": "$2b$10$nBlILzcJYWh25y7VpkYr3uXhNehZzbKJ8A/4W9GOtYQAAfoX1BxLG",
+    "id": 3,
+    "profileImage": "/image.png"
+  },
+  {
+    "name": "moshe",
+    "password": "$2b$10$7MD/7ZYam4Kw5nAiT.aS7eq23Oyy8/fmhU.efCp8Ee2NOgYf2p3i2",
+    "id": 4,
+    "profileImage": "/image.png"
+  },
+  {
+    "name": "ww",
+    "password": "$2b$10$l82HlgC12B26tXc.jx6vg.1E50qx8OUZK8vBLijz.fmXiLDVqE5rG",
+    "id": 5,
+    "profileImage": "/image.png"
+  }
+]
